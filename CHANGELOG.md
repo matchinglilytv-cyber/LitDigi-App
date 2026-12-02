@@ -4,6 +4,15 @@ Seluruh pembaruan aplikasi Android dan layanan web **LitDigi** (`https://litdigi
 
 ---
 
+## v1.5.0 (2 Desember 2026)
+
+### Baru & Ditingkatkan
+- **Sinkronisasi Widget & Pintasan Aplikasi:** Widget *Home Screen* serta pintasan aplikasi Android kini menyesuaikan secara dinamis dengan status akun dan layanan yang aktif.
+- **Dukungan Penuh Benefit Keanggotaan:** Pembaruan sistem penghargaan aktivitas membaca dan pengalaman komunitas agar terintegrasi mulus antara website dan aplikasi Android.
+- **Antarmuka Lebih Bersih & Fokus:** Penyederhanaan menu, catatan pembaruan, dan tautan masuk sesuai hak fitur masing-masing akun.
+
+---
+
 ## v1.4.0 (2 Desember 2026)
 
 ### Baru & Ditingkatkan
