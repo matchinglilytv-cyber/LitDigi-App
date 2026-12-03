@@ -4,6 +4,16 @@ Seluruh pembaruan aplikasi Android dan layanan web **LitDigi** (`https://litdigi
 
 ---
 
+## v1.7.0 (3 Desember 2026)
+
+### Baru & Ditingkatkan
+- **Notifikasi Luar Aplikasi & Luar Website (Web + Android):** Pembaruan sistem notifikasi push ganda agar pengguna tetap menerima pemberitahuan karya baru, bab baru markah, dan pengumuman resmi LitDigi di luar browser maupun di luar APK Android.
+- **Saluran Notifikasi Terpisah & Pengaturan Kategori:** Aplikasi Android kini memisahkan saluran prioritas tinggi untuk *Karya & Bab Baru Penulis* dan *Pengumuman Sistem*, dengan opsi preferensi per kategori serta uji coba notifikasi di menu Edit Profil.
+- **Sinkronisasi Penuh Katalog Border:** Seluruh 9 border avatar animasi WebP kini tampil seragam dan tersinkron langsung di LitShop pada web dan aplikasi Android.
+- **Respons Latar Belakang Lebih Cepat:** Penyempurnaan sinkronisasi pesan berkala setiap 15 menit saat perangkat aktif di luar aplikasi dan dukungan tautan langsung menuju karya terkait saat notifikasi diketuk.
+
+---
+
 ## v1.6.0 (3 Desember 2026)
 
 ### Baru & Ditingkatkan

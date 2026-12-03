@@ -1,1 +1,1 @@
-9e08a5b0341045cec7ac4e8e2acf8ec43b6aab05994faed0fab4078e2fbcaedf  LitDigi-v1.6.0.apk
+ac2ea7e1fee03dc859780a8768ee8a16c21a5323aae48785a5aefce74ae097b6  LitDigi-v1.7.0.apk
