@@ -3,8 +3,8 @@
 **LitDigi** adalah platform literasi digital Indonesia untuk membaca, menulis, menerbitkan, dan mengarsipkan karya sastra maupun pemikiran secara aman dalam satu ekosistem web dan aplikasi Android.
 
 - **Website Resmi:** [https://litdigi.com](https://litdigi.com)
-- **Unduh APK Terbaru (`v1.7.0`):** [LitDigi-v1.7.0.apk (GitHub Releases)](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.7.0/LitDigi-v1.7.0.apk)
-- **Unduh Langsung dari Repositori:** [apk/LitDigi-v1.7.0.apk](apk/LitDigi-v1.7.0.apk)
+- **Unduh APK Terbaru (`v1.8.0`):** [LitDigi-v1.8.0.apk (GitHub Releases)](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.8.0/LitDigi-v1.8.0.apk)
+- **Unduh Langsung dari Repositori:** [apk/LitDigi-v1.8.0.apk](apk/LitDigi-v1.8.0.apk)
 - **Catatan Pembaruan Lengkap:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
@@ -47,11 +47,12 @@ Website **LitDigi** menyediakan ruang baca dan publikasi bagi pembaca serta penu
 
 ---
 
-## Ringkasan Pembaruan Terbaru (`v1.7.0`)
+## Ringkasan Pembaruan Terbaru (`v1.8.0`)
 
-- **Notifikasi Luar Aplikasi untuk Karya Penulis & Sistem:** Terima pemberitahuan karya atau bab baru dari penulis yang diikuti, karya di markah, serta pengumuman rilis dan pemeliharaan resmi langsung di perangkat Android maupun browser (saat website/APK ditutup), dengan saluran prioritas tinggi dan kendali kategori notifikasi di Edit Profil.
-- **Sinkronisasi Penuh Katalog Border LitShop:** Seluruh 9 border profil animasi WebP kini tersinkron penuh di toko kosmetik aplikasi dan web.
-- **Pembaruan Sebelumnya (`v1.6.0`):** Brankas Kode Redeem Interaktif dengan respons haptik, catatan rilis live, dan layar mode pemeliharaan terintegrasi Web & APK.
+- **Perbaikan Total Notifikasi Perangkat (APK & Website):** Perbaikan deteksi izin Android 13+, pengalihan otomatis ke Pengaturan Notifikasi HP bila izin sempat ditolak, sinkronisasi otomatis saat kembali ke aplikasi (`onResume`), serta fallback cerdas di browser agar sakelar notifikasi dan uji coba langsung berfungsi.
+- **Navigasi Bawah Baru & Pusat Pengaturan Aplikasi:** Tab bawah kini berfokus pada **Beranda, Karya, Tulis, Pesan, dan Pengaturan**. Seluruh kontrol profil, notifikasi, kotak pesan, tema (**Terang / Gelap / AMOLED**), Eye-Care, ukuran huruf, Webtoon, haptik, dan perpustakaan offline terpusat dalam satu panel di bawah.
+- **Akses Games / Arcade Khusus Role Beta Tester:** Menu Games dihilangkan dari navigasi utama APK dan hanya aktif bagi pengguna ber-role **Beta Tester** (atau Admin), dengan pemberitahuan jelas bila diakses tanpa akses role.
+- **Panel Admin Mobile-First (Tinggal Gulir):** Direktori fitur admin dan bilah tab gulir horizontal di mobile sehingga seluruh fitur dapat dibuka langsung dengan menggulir tanpa harus mengetik pencarian.
 
 Detail riwayat versi sebelumnya tersedia di [CHANGELOG.md](CHANGELOG.md).
 
@@ -60,7 +61,7 @@ Detail riwayat versi sebelumnya tersedia di [CHANGELOG.md](CHANGELOG.md).
 ## Panduan Instalasi APK di Android
 
 1. Pastikan perangkat menggunakan **Android 8.0 (Oreo)** atau versi yang lebih baru.
-2. Unduh berkas [LitDigi-v1.7.0.apk](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.7.0/LitDigi-v1.7.0.apk).
+2. Unduh berkas [LitDigi-v1.8.0.apk](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.8.0/LitDigi-v1.8.0.apk).
 3. Ketuk berkas `.apk` yang sudah terunduh. Jika muncul permintaan izin instalasi dari sumber eksternal, aktifkan **"Izinkan dari sumber ini"** di setelan Android lalu lanjutkan pemasangan.
 4. *(Opsional)* Untuk memeriksa keaslian berkas unduhan, cocokkan nilai SHA-256 pada [apk/SHA256SUMS.txt](apk/SHA256SUMS.txt).
 

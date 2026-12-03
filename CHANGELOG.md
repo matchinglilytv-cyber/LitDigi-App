@@ -4,13 +4,21 @@ Seluruh pembaruan aplikasi Android dan layanan web **LitDigi** (`https://litdigi
 
 ---
 
+## v1.8.0 (3 Desember 2026)
+
+### Baru & Ditingkatkan
+- **Perbaikan Notifikasi Perangkat (APK & Web):** Menambahkan status izin notifikasi native (`getNotificationStatusJson`), pembukaan otomatis Pengaturan Notifikasi Android bila izin sempat ditolak permanen, sinkronisasi otomatis saat kembali ke aplikasi (`onResume`), perbaikan deteksi sesi login pada bridge JS, serta fallback notifikasi browser yang mulus (termasuk Brave).
+- **Navigasi Bawah 5-Tab & Pusat Pengaturan Aplikasi:** Navigasi bawah kini terdiri dari **Beranda, Karya, Tulis, Pesan (dengan badge belum dibaca), dan Pengaturan**. Panel **Pengaturan & Tampilan** menghimpun profil, notifikasi & kategori push, kotak pesan, tema **Terang / Gelap / AMOLED**, Eye-Care, ukuran teks baca, Mode Webtoon, getar haptik, dan perpustakaan offline dalam satu ketukan.
+- **Pembatasan Games / Arcade Khusus Role Beta Tester:** Menu Games dihilangkan dari bar utama APK agar tampilan tetap bersih; hanya terbuka bagi pemegang role **Beta Tester** (atau Admin) dan memberi notifikasi jelas bila diakses tanpa akses.
+- **Panel Admin Mobile-First (Gulir Tanpa Cari):** Penambahan direktori fitur admin vertikal dan bar tab geser horizontal di perangkat mobile agar admin cukup menggulir dan mengetuk fitur tanpa mengetik pencarian, disertai pembungkus tabel anti-overflow.
+
+---
+
 ## v1.7.0 (3 Desember 2026)
 
 ### Baru & Ditingkatkan
-- **Notifikasi Luar Aplikasi & Luar Website (Web + Android):** Pembaruan sistem notifikasi push ganda agar pengguna tetap menerima pemberitahuan karya baru, bab baru markah, dan pengumuman resmi LitDigi di luar browser maupun di luar APK Android.
-- **Saluran Notifikasi Terpisah & Pengaturan Kategori:** Aplikasi Android kini memisahkan saluran prioritas tinggi untuk *Karya & Bab Baru Penulis* dan *Pengumuman Sistem*, dengan opsi preferensi per kategori serta uji coba notifikasi di menu Edit Profil.
-- **Sinkronisasi Penuh Katalog Border:** Seluruh 9 border avatar animasi WebP kini tampil seragam dan tersinkron langsung di LitShop pada web dan aplikasi Android.
-- **Respons Latar Belakang Lebih Cepat:** Penyempurnaan sinkronisasi pesan berkala setiap 15 menit saat perangkat aktif di luar aplikasi dan dukungan tautan langsung menuju karya terkait saat notifikasi diketuk.
+- **Push Notification Dual-Channel (Web + APK):** Pemisahan saluran notifikasi prioritas tinggi (*Karya & Bab Baru Penulis* dan *Pengumuman & Pembaruan LitDigi*), pembersihan tag HTML notifikasi, polling latar belakang 15 menit, serta preferensi kategori notifikasi per pengguna.
+- **Unifikasi Border Admin & LitShop:** Sinkronisasi dua arah katalog 9 border animasi WebP antara panel pengelola dan etalase LitShop.
 
 ---
 
