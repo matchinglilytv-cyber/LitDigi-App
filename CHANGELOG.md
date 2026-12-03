@@ -4,6 +4,17 @@ Seluruh pembaruan aplikasi Android dan layanan web **LitDigi** (`https://litdigi
 
 ---
 
+## v1.9.0 (3 Desember 2026)
+
+### Baru & Ditingkatkan
+- **Update Timpa Langsung Tanpa Uninstall (Permanent Signing Keystore + In-App Updater):** Migrasi ke sertifikat rilis PKCS12 permanen (SHA-256 `9C:43:BD:F1:...`, valid hingga 2054) serta penambahan modul `AppUpdater` (`REQUEST_INSTALL_PACKAGES` + `FileProvider`) dan tombol **Cek Pembaruan APK** di menu *Pengaturan* bawah. Mulai `v1.9.0` dan seterusnya, pembaruan APK dapat langsung ditimpa tanpa menghapus aplikasi maupun data login.
+- **Peringatan Izin Notifikasi Awal Aplikasi:** Dialog informatif otomatis muncul saat pertama kali membuka APK apabila izin notifikasi Android belum aktif.
+- **Siaran Push Instan Tanpa Delay + Override + Anti-Spam (`5 pesan / 30 detik`):** Pengiriman Web Push paralel (`curl_multi`), siaran paksa ke semua pengguna via *Live Broadcast Banner* (`GET /push/live-poll`) tanpa menunggu user menyalakan sakelar push, serta pembatas anti-spam sliding-window maksimal 5 pesan per 30 detik (`HTTP 429`).
+- **Hapus Pesan Sistem & Sosial (Satu per Satu atau Hapus Semua):** Pengguna kini dapat menghapus pesan sistem maupun sosial satu per satu atau membersihkan seluruh tab/kotak masuk melalui `POST /pesan/delete` & `POST /pesan/delete-all`.
+- **Deteksi Akun & Aplikasi Real-Time di Panel Admin:** Penambahan `getDeviceAppContextJson()` pada bridge APK dan kartu deteksi langsung di Panel Admin untuk memantau akun aktif, versi APK, perangkat Android, serta status notifikasi/FCM.
+
+---
+
 ## v1.8.0 (3 Desember 2026)
 
 ### Baru & Ditingkatkan

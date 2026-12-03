@@ -3,8 +3,8 @@
 **LitDigi** adalah platform literasi digital Indonesia untuk membaca, menulis, menerbitkan, dan mengarsipkan karya sastra maupun pemikiran secara aman dalam satu ekosistem web dan aplikasi Android.
 
 - **Website Resmi:** [https://litdigi.com](https://litdigi.com)
-- **Unduh APK Terbaru (`v1.8.0`):** [LitDigi-v1.8.0.apk (GitHub Releases)](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.8.0/LitDigi-v1.8.0.apk)
-- **Unduh Langsung dari Repositori:** [apk/LitDigi-v1.8.0.apk](apk/LitDigi-v1.8.0.apk)
+- **Unduh APK Terbaru (`v1.9.0`):** [LitDigi-v1.9.0.apk (GitHub Releases)](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.9.0/LitDigi-v1.9.0.apk)
+- **Unduh Langsung dari Repositori:** [apk/LitDigi-v1.9.0.apk](apk/LitDigi-v1.9.0.apk)
 - **Catatan Pembaruan Lengkap:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
@@ -47,12 +47,13 @@ Website **LitDigi** menyediakan ruang baca dan publikasi bagi pembaca serta penu
 
 ---
 
-## Ringkasan Pembaruan Terbaru (`v1.8.0`)
+## Ringkasan Pembaruan Terbaru (`v1.9.0`)
 
-- **Perbaikan Total Notifikasi Perangkat (APK & Website):** Perbaikan deteksi izin Android 13+, pengalihan otomatis ke Pengaturan Notifikasi HP bila izin sempat ditolak, sinkronisasi otomatis saat kembali ke aplikasi (`onResume`), serta fallback cerdas di browser agar sakelar notifikasi dan uji coba langsung berfungsi.
-- **Navigasi Bawah Baru & Pusat Pengaturan Aplikasi:** Tab bawah kini berfokus pada **Beranda, Karya, Tulis, Pesan, dan Pengaturan**. Seluruh kontrol profil, notifikasi, kotak pesan, tema (**Terang / Gelap / AMOLED**), Eye-Care, ukuran huruf, Webtoon, haptik, dan perpustakaan offline terpusat dalam satu panel di bawah.
-- **Akses Games / Arcade Khusus Role Beta Tester:** Menu Games dihilangkan dari navigasi utama APK dan hanya aktif bagi pengguna ber-role **Beta Tester** (atau Admin), dengan pemberitahuan jelas bila diakses tanpa akses role.
-- **Panel Admin Mobile-First (Tinggal Gulir):** Direktori fitur admin dan bilah tab gulir horizontal di mobile sehingga seluruh fitur dapat dibuka langsung dengan menggulir tanpa harus mengetik pencarian.
+- **Update Timpa Langsung Tanpa Hapus APK (Keystore Permanen + In-App Updater):** Mulai `v1.9.0`, seluruh APK ditandatangani memakai sertifikat rilis permanen (valid hingga 2054) serta dilengkapi tombol **Cek Pembaruan APK (Timpa Langsung)** di menu *Pengaturan* bawah. *(Catatan: jika Anda meng-upgrade dari `v1.8.0` atau lebih lama, lakukan 1× hapus instalasi terakhir; mulai `v1.9.0` ke atas semua pembaruan selanjutnya langsung ditimpa tanpa hapus aplikasi dan data login tetap aman.)*
+- **Peringatan Izin Notifikasi di Awal Aplikasi:** Saat aplikasi pertama kali dibuka dan izin notifikasi belum aktif, muncul dialog panduan yang langsung mengarahkan ke aktivasi notifikasi Android.
+- **Siaran Push Instan Tanpa Delay & Anti-Spam (`5 pesan / 30 detik`):** Siaran resmi pengelola terkirim paralel tanpa delay ke seluruh pengguna (termasuk live banner otomatis di web & APK) dengan proteksi anti-spam ketat maksimal 5 pesan per 30 detik.
+- **Hapus Pesan Sistem & Sosial (Satu per Satu atau Semua):** Pengguna kini bebas menghapus pesan sistem maupun sosial satu per satu atau sekaligus dari Kotak Masuk.
+- **Deteksi Langsung Akun & Aplikasi di Panel Admin:** Panel Admin otomatis menampilkan deteksi akun aktif, versi APK, model perangkat, dan status notifikasi/FCM secara real-time.
 
 Detail riwayat versi sebelumnya tersedia di [CHANGELOG.md](CHANGELOG.md).
 
@@ -61,7 +62,8 @@ Detail riwayat versi sebelumnya tersedia di [CHANGELOG.md](CHANGELOG.md).
 ## Panduan Instalasi APK di Android
 
 1. Pastikan perangkat menggunakan **Android 8.0 (Oreo)** atau versi yang lebih baru.
-2. Unduh berkas [LitDigi-v1.8.0.apk](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.8.0/LitDigi-v1.8.0.apk).
+2. Unduh berkas [LitDigi-v1.9.0.apk](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.9.0/LitDigi-v1.9.0.apk).
+3. *(Khusus transisi dari `v1.8.0` ke `v1.9.0`)* Hapus versi lama terlebih dahulu 1 kali untuk beralih ke sertifikat rilis permanen. Untuk semua update setelah `v1.9.0`, cukup timpa langsung atau gunakan menu **Pengaturan → Cek Pembaruan APK**.
 3. Ketuk berkas `.apk` yang sudah terunduh. Jika muncul permintaan izin instalasi dari sumber eksternal, aktifkan **"Izinkan dari sumber ini"** di setelan Android lalu lanjutkan pemasangan.
 4. *(Opsional)* Untuk memeriksa keaslian berkas unduhan, cocokkan nilai SHA-256 pada [apk/SHA256SUMS.txt](apk/SHA256SUMS.txt).
 
