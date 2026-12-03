@@ -3,8 +3,8 @@
 **LitDigi** adalah platform literasi digital Indonesia untuk membaca, menulis, menerbitkan, dan mengarsipkan karya sastra maupun pemikiran secara aman dalam satu ekosistem web dan aplikasi Android.
 
 - **Website Resmi:** [https://litdigi.com](https://litdigi.com)
-- **Unduh APK Terbaru (`v1.5.0`):** [LitDigi-v1.5.0.apk (GitHub Releases)](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.5.0/LitDigi-v1.5.0.apk)
-- **Unduh Langsung dari Repositori:** [apk/LitDigi-v1.5.0.apk](apk/LitDigi-v1.5.0.apk)
+- **Unduh APK Terbaru (`v1.6.0`):** [LitDigi-v1.6.0.apk (GitHub Releases)](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.6.0/LitDigi-v1.6.0.apk)
+- **Unduh Langsung dari Repositori:** [apk/LitDigi-v1.6.0.apk](apk/LitDigi-v1.6.0.apk)
 - **Catatan Pembaruan Lengkap:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
@@ -47,11 +47,12 @@ Website **LitDigi** menyediakan ruang baca dan publikasi bagi pembaca serta penu
 
 ---
 
-## Ringkasan Pembaruan Terbaru (`v1.5.0`)
+## Ringkasan Pembaruan Terbaru (`v1.6.0`)
 
-- **Sinkronisasi Widget & Pintasan Dinamis:** Widget layar utama serta pintasan cepat Android menyesuaikan tampilan dan status fitur yang aktif di akun pengguna.
-- **Personalisasi Keanggotaan & Benefit Akun:** Penyempurnaan sistem benefit keanggotaan untuk bonus aktivitas membaca dan kemudahan akses di aplikasi maupun website.
-- **Peningkatan Kompatibilitas Upload & Visual (`v1.4.0`):** Pemilihan berkas gambar/video lintas tipe ponsel Android, 9 desain border profil animasi v2, dan koleksi banner animasi di LitShop.
+- **Brankas Kode Redeem Interaktif:** Tampilan brankas hadiah beranimasi dengan penukaran instan untuk LitCoin, EXP, border dan banner profil animasi WebP, serta hadiah event komunitas.
+- **Catatan Rilis & Pembaruan Live:** Halaman informasi pembaruan versi aplikasi dan website selalu tersinkron otomatis dari pengelola platform.
+- **Mode Pemeliharaan Terintegrasi Web & APK:** Pemberitahuan pemeliharaan terjadwal tampil rapi di website maupun aplikasi Android (`v1.6.0`) tanpa memutus sesi pemulihan, lengkap dengan respons haptik saat mengklaim hadiah.
+- **Pembaruan Sebelumnya (`v1.5.0`):** Sinkronisasi widget dan pintasan dinamis, sistem benefit keanggotaan, 9 desain border profil v2, serta 4 banner animasi eksklusif di LitShop.
 
 Detail riwayat versi sebelumnya tersedia di [CHANGELOG.md](CHANGELOG.md).
 
@@ -60,7 +61,7 @@ Detail riwayat versi sebelumnya tersedia di [CHANGELOG.md](CHANGELOG.md).
 ## Panduan Instalasi APK di Android
 
 1. Pastikan perangkat menggunakan **Android 8.0 (Oreo)** atau versi yang lebih baru.
-2. Unduh berkas [LitDigi-v1.5.0.apk](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.5.0/LitDigi-v1.5.0.apk).
+2. Unduh berkas [LitDigi-v1.6.0.apk](https://github.com/matchinglilytv-cyber/LitDigi-App/releases/download/v1.6.0/LitDigi-v1.6.0.apk).
 3. Ketuk berkas `.apk` yang sudah terunduh. Jika muncul permintaan izin instalasi dari sumber eksternal, aktifkan **"Izinkan dari sumber ini"** di setelan Android lalu lanjutkan pemasangan.
 4. *(Opsional)* Untuk memeriksa keaslian berkas unduhan, cocokkan nilai SHA-256 pada [apk/SHA256SUMS.txt](apk/SHA256SUMS.txt).
 

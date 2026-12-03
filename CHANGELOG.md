@@ -4,6 +4,16 @@ Seluruh pembaruan aplikasi Android dan layanan web **LitDigi** (`https://litdigi
 
 ---
 
+## v1.6.0 (3 Desember 2026)
+
+### Baru & Ditingkatkan
+- **Brankas Kode Redeem Interaktif:** Pembaruan antarmuka penukaran kode hadiah beranimasi dengan klaim instan ke akun pengguna, termasuk hadiah LitCoin, EXP, serta border dan banner WebP eksklusif lengkap dengan umpan balik haptik di Android.
+- **Catatan Rilis & Pembaruan Terintegrasi:** Daftar pembaruan versi website dan aplikasi kini terhubung langsung agar pengguna selalu melihat informasi rilis terkini.
+- **Dukungan Mode Pemeliharaan Lintas Web & APK:** Saat layanan sedang dalam perbaikan atau pembaruan sistem, pengguna melihat layar pemberitahuan pemeliharaan yang informatif tanpa halaman error kosong di aplikasi Android.
+- **Peningkatan Stabilitas Background Sync:** Pekerja sinkronisasi notifikasi di Android menyesuaikan kondisi pemeliharaan server secara aman.
+
+---
+
 ## v1.5.0 (2 Desember 2026)
 
 ### Baru & Ditingkatkan
